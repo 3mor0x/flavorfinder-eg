@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorFinder | Egyptian Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i> FlavorFinder
+            </div>
+            <p>Discover authentic Egyptian recipes with ease.</p>
+        </header>
+
+        <main>
+            <form id="search-form" class="search-box">
+                <input type="text" id="search-input" placeholder="ابحث عن أكلة (مثال: كشري، ملوخية، حواوشي)..." autocomplete="off" dir="auto">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+
+            <div id="error-msg" class="error hidden">عذراً، لم نتمكن من العثور على هذه الأكلة!</div>
+            <div id="loader" class="loader hidden">Cooking up results... <i class="fa-solid fa-spinner fa-spin"></i></div>
+
+            <div id="recipe-card" class="recipe-card hidden">
+                <div class="recipe-header">
+                    <img id="meal-img" src="" alt="Meal Image">
+                    <div class="recipe-info">
+                        <h2 id="meal-name">Meal Name</h2>
+                        <div class="tags">
+                            <span id="meal-category" class="tag"><i class="fa-solid fa-tag"></i> Category</span>
+                            <span id="meal-area" class="tag"><i class="fa-solid fa-earth-americas"></i> Area</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-body">
+                    <div class="ingredients-section">
+                        <h3><i class="fa-solid fa-basket-shopping"></i> Ingredients</h3>
+                        <ul id="ingredients-list">
+                            </ul>
+                    </div>
+                    
+                    <div class="instructions-section">
+                        <h3><i class="fa-solid fa-list-check"></i> Instructions</h3>
+                        <p id="meal-instructions">Instructions go here...</p>
+                    </div>
+                </div>
+
+                <div class="recipe-footer">
+                    <h4><i class="fa-brands fa-youtube"></i> Video Tutorials</h4>
+                    <div id="youtube-links-container" class="yt-container">
+                        </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="creator-footer">
+            <p>Built with <i class="fa-solid fa-code"></i> by <strong>Amr Othman</strong></p>
+            <a href="https://wa.me/201009694831" target="_blank" class="whatsapp-btn">
+                <i class="fa-brands fa-whatsapp"></i> Hire Me
+            </a>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
